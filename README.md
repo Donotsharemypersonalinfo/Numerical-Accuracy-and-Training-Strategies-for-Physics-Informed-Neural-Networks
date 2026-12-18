@@ -1,6 +1,6 @@
 # Numerical Accuracy and Training Strategies for Physics-Informed Neural Networks
 
-Coursework repository for **ENM 5310**, containing the main execution notebook (`531 Project Submission Candidate Fixed.ipynb`) and the final project paper (`ENM 5310 Final Project Paper.pdf`) on the `main` branch.
+Final project repository for **ENM 5310**, containing the main execution notebook (`531 Project Submission Candidate Fixed.ipynb`) and the final project paper (`ENM 5310 Final Project Paper.pdf`) on the `main` branch.
 
 ## Repository Contents
 
